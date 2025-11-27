@@ -4,7 +4,7 @@ This project measures the water level in a tank using an **HC-SR04 ultrasonic se
 
 ---
 
-## 🛠️ Components Used
+## Components Used
 | Component | Quantity |
 |-----------|----------|
 | Arduino Nano | 1 |
@@ -12,3 +12,6 @@ This project measures the water level in a tank using an **HC-SR04 ultrasonic se
 | Breadboard | 1 |
 | Jumper Wires | Few |
 | Laptop/USB Cable | 1 (for power & data) |
+
+# Circuit Flow
+<img width="2816" height="1536" alt="Gemini_Generated_Image_safckwsafckwsafc" src="https://github.com/user-attachments/assets/5429bbcd-a933-4795-b422-e2b0807eaee7" />
